@@ -14,4 +14,3 @@ RUN php composer.phar create-project --prefer-dist laravel/laravel laravel
 
 ENTRYPOINT [ "php","laravel/artisan","serve" ]
 CMD [ "--host=0.0.0.0" ]
-
